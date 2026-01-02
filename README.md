@@ -1,5 +1,8 @@
 # Legacy Data Migrator
 
+![Legacy Data Migration: Chaos to Precision](assets/cover.png)
+
+
 **Converting Unstructured Excel Chaos into SQL Precision**
 
 This project demonstrates a robust Data Engineering / ETL workflow. It simulates a common real-world scenario where critical business data is trapped in messy, unstructured Excel files, and provides a Python-based pipeline to sanitize, validate, and migrate that data into a clean SQL schema.
